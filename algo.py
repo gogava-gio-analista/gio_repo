@@ -1,0 +1,2 @@
+print('algo')
+s
