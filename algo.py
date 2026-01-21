@@ -1,2 +1,5 @@
 print('algo')
-s
+
+print('algo2')
+print('algo3')
+print('algo4')
